@@ -1,0 +1,37 @@
+.content {
+    background: white;
+    border: 1px solid var(--border-color);
+    padding: 10px;
+    border-radius: 4px;
+}
+
+.dropdown {
+    width: inherit;
+    height: inherit;
+}
+
+.dropdown-btn {
+    background: none;
+    border: none;
+    font-size: var(--font-size-base);
+    color: var(--nav-item-color);
+    cursor: pointer;
+    font-size: var(--nav-item-size);
+}
+
+.padding-left {
+    padding-left: 6px;
+}
+
+.absolute {
+    position: absolute;
+    top: 7%;
+}
+
+.show {
+    display: block;
+}
+
+.hide {
+    display: none;
+}

@@ -1,0 +1,33 @@
+:root {
+    --font-family: 'Inter', sans-serif;
+    --font-size-base: 16px;
+    --font-size-heading: 24px;
+    --color-primary: white;
+    --color-secondary: rgb(231, 230, 230);
+    --star-color: rgb(112, 112, 112);
+    --border-color: rgb(185, 185, 185);
+    --background-color-base: rgb(204, 202, 202);
+    --logo-color: rgb(203, 63, 63);
+    --text-primary-color: black;
+    --nav-item-size: 14px;
+    --nav-item-color: rgb(93, 93, 93);
+    --nav-item-padding: 18px 14px;
+    --add-btn-color: rgb(79, 135, 255);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    height: 100%;
+}
+
+body {
+    font-family: var(--font-family);
+    font-size: var(--font-size-base);
+    background-color: var(--background-color-base);
+    min-height: 100%;
+}

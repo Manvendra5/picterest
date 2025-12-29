@@ -1,0 +1,59 @@
+nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: white;
+    padding: 0px 30px;
+}
+
+.add-pic-btn {
+    background: none;
+    border: none;
+    font: inherit;
+    font-size: var(--nav-item-size);
+    color: var(--nav-item-color);
+    padding: var(--nav-item-padding);
+}
+
+.logo {
+    flex: 0.1;
+    padding: 4px;
+}
+
+.btn-container {
+    flex: 0.7;
+    margin-left: 10px;
+    display: flex;
+    align-items: center;
+}
+
+.nav-item {
+    color: var(--nav-item-color);
+    text-decoration: none;
+    font-family: inherit;
+    height: 100%;
+    border: none;
+    padding: var(--nav-item-padding);
+    font-size: var(--nav-item-size);
+    cursor: pointer;
+}
+
+.github-btn {
+    flex: 0.05;
+    background: none;
+    font-family: inherit;
+    font-size: 15px;
+    padding: 7px 9px;
+    border-radius: 3px;
+    border: 1px solid grey;
+}
+
+.github-btn:hover {
+    cursor: pointer;
+    background-color: var(--color-secondary);
+}
+
+.pied-piper-logo{
+    font-size: 42px;
+    color: var(--logo-color);
+}

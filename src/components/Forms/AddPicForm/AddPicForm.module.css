@@ -1,0 +1,30 @@
+input {
+    padding: 5px 2px;
+    margin: 3px 0;
+    font-family: var(--font-family);
+    font-size: var(--text-font-size);
+}
+
+.add-form {
+    display: flex;
+    flex-direction: column;
+    width: 15vw;
+}
+
+.add-btn {
+    cursor: pointer;
+    font-family: var(--font-family);
+    margin-top: 3px;
+    background: var(--add-btn-color);
+    color: white;
+    border: none;
+    padding: 7px;
+    font-size: var(--text-font-size);
+    border: 1px solid var(--add-btn-color);
+
+}
+
+.add-btn:hover {
+    background: rgb(37, 97, 225);
+    border: 1px solid black;
+}
